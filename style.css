@@ -58,3 +58,12 @@ footer{padding:22px 32px 40px;font-size:14px}
 .grid3 .cell{border-right:4px solid var(--black)}
 .grid3 .cell:last-child{border-right:0}
 @media(max-width:820px){.about-cols,.facts,.grid3{grid-template-columns:1fr}.about-cols>div:first-child,.grid3 .cell{border-right:0}.facts div+div{border-left:0;border-top:4px solid var(--black)}}
+.top .name{border:0;padding:0}
+.top .name:hover{background:none;color:inherit}
+.top nav{display:flex;gap:10px;flex-wrap:wrap}
+.top nav a[aria-current]{background:var(--black);color:var(--paper)}
+.facts.f4{grid-template-columns:repeat(4,1fr);border-bottom:4px solid var(--black)}
+.cell .more{display:inline-block;margin-top:14px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:14px}
+.pending{border:3px dashed var(--red);padding:16px 20px;background:#fff8ec;font-size:16px}
+.pending strong{color:var(--red)}
+@media(max-width:820px){.facts.f4{grid-template-columns:1fr}.top{flex-direction:column;align-items:flex-start;gap:12px}}

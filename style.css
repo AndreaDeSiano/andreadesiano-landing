@@ -72,3 +72,4 @@ footer{padding:22px 32px 40px;font-size:14px}
 .industries p{margin:0 0 18px}
 .tags{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
 .tags li{border:2px solid var(--black);padding:6px 14px;font-weight:600;font-size:15px;background:#fff}
+.fronts li:nth-child(4)::before{background:var(--black)}
